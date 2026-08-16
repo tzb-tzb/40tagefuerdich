@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#7b2334">
+  <meta name="description" content="40 kleine Liebesbotschaften – Tag für Tag.">
+  <title>40 Tage für dich ♥</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <style>.test-banner{position:sticky;top:0;z-index:20;padding:.55rem 1rem;background:#7b2334;color:#fff;text-align:center;font-size:.78rem;font-weight:800;letter-spacing:.08em}.test-banner+.hero{padding-top:calc(3rem + env(safe-area-inset-top))}</style>
+</head>
+<body>
+  <div class="test-banner">TESTVERSION · Alle 40 Tage sind geöffnet</div>
+  <header class="hero">
+    <span class="eyebrow">23. August – 1. Oktober 2026</span>
+    <h1>40 Tage für dich <span aria-hidden="true">♥</span></h1>
+    <p>40 kleine Erinnerungen daran, wie viel großartige Momente wir schon zusammen erleben durften!</p>
+    <div id="status" class="status" aria-live="polite">Testmodus: Tippe auf einen beliebigen Tag.</div>
+  </header>
+  <main>
+    <section id="days" class="days" aria-label="Deine 40 Tage"></section>
+  </main>
+  <dialog id="dayDialog">
+    <button class="close" aria-label="Schließen">×</button>
+    <img id="dialogImage" alt="">
+    <div class="dialog-copy">
+      <p id="dialogDate" class="eyebrow"></p>
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogText"></p>
+      <blockquote id="dialogQuote"></blockquote>
+      <div id="concert" class="concert" hidden>
+        <h3>♪ Bryan Adams – wir sind dabei!</h3>
+        <p><strong>6. Oktober 2026 · Nürnberg</strong></p>
+        <p>Weil nach 40 Tagen noch lange nicht Schluss ist: Hier wartet unser gemeinsamer Konzertabend.</p>
+        <img src="assets/ticket-qr.png" alt="Platzhalter für den Ticket-QR-Code">
+      </div>
+    </div>
+  </dialog>
+  <footer>Mit Liebe gemacht – und mit ziemlich viel Vorfreude. ♥</footer>
+  <script src="app.js"></script>
+</body>
+</html>
